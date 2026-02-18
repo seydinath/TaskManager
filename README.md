@@ -505,7 +505,7 @@ curl -X POST http://localhost:5000/api/tasks \
 
 This project demonstrates:
 
-✅ **Error Handling**
+**Error Handling**
 - Custom AppError class for consistency
 - Centralized error middleware
 - AsyncWrapper for safe async operations
@@ -513,14 +513,14 @@ This project demonstrates:
 - JWT error handling (expired, invalid tokens)
 - HTTP status codes following REST conventions
 
-✅ **Authentication & Authorization**
+**Authentication & Authorization**
 - JWT generation and verification
 - Password hashing and comparison
 - Google OAuth 2.0 integration
 - Protected routes with middleware
 - Ownership-based access control
 
-✅ **Security Best Practices**
+**Security Best Practices**
 - Helmet for HTTP headers
 - Input sanitization (NoSQL injection, XSS)
 - Rate limiting
@@ -550,4 +550,4 @@ Your Name
 
 ---
 
-**Happy Task Managing! 🚀**
+**Happy Task Managing! **

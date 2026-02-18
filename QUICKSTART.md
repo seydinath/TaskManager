@@ -135,16 +135,16 @@ curl -X PATCH http://localhost:5000/api/tasks/{task_id}/toggle \
 
 ## What's Implemented
 
-✅ JWT Authentication  
-✅ Google OAuth  
-✅ Password Hashing (bcryptjs)  
-✅ Task CRUD Operations  
-✅ Ownership Verification  
-✅ Input Sanitization  
-✅ Rate Limiting  
-✅ Error Handling  
-✅ Security Headers (Helmet)  
-✅ XSS Protection  
+JWT Authentication  
+Google OAuth  
+Password Hashing (bcryptjs)  
+Task CRUD Operations  
+Ownership Verification  
+Input Sanitization  
+Rate Limiting  
+Error Handling  
+Security Headers (Helmet)  
+XSS Protection  
 
 ---
 
@@ -210,4 +210,4 @@ Before deploying to production:
 
 ---
 
-Happy Task Managing! 🚀
+Happy Task Managing! 
